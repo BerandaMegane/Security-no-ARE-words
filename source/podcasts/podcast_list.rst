@@ -33,6 +33,9 @@
    * - ID
      - タイトル
      - 公開日
+   * - S3#326
+     - `第326回 サンタはいつやってくる！？スペシャル！ <https://www.tsujileaks.com/?p=2422>`_ 
+     - 2026-12-01T20:00+09:00
    * - S3#325
      - `第325回 今日から冬ということにします！スペシャル！ <https://www.tsujileaks.com/?p=2419>`_ 
      - 2026-11-24T08:00+09:00
@@ -1231,6 +1234,8 @@
      - `第1回 タイトルも決まってないけどとりあえず始めましたスペシャル <https://www.tsujileaks.com/?p=10>`_ 
      - 2011-02-21T01:46+09:00
 
+.. _第326回 サンタはいつやってくる！？スペシャル！: https://www.tsujileaks.com/?p=2422
+.. _S3#326: https://www.tsujileaks.com/?p=2422
 .. _第325回 今日から冬ということにします！スペシャル！: https://www.tsujileaks.com/?p=2419
 .. _S3#325: https://www.tsujileaks.com/?p=2419
 .. _第324回 為になるオススメ！スペシャル！: https://www.tsujileaks.com/?p=2412
