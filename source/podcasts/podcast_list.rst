@@ -33,6 +33,9 @@
    * - ID
      - タイトル
      - 公開日
+   * - S3#327
+     - `第327回 あなたの心に永続化！スペシャル！ <https://www.tsujileaks.com/?p=2426>`_ 
+     - 2026-12-07T20:00+09:00
    * - S3#326
      - `第326回 サンタはいつやってくる！？スペシャル！ <https://www.tsujileaks.com/?p=2422>`_ 
      - 2026-12-01T20:00+09:00
@@ -1234,6 +1237,8 @@
      - `第1回 タイトルも決まってないけどとりあえず始めましたスペシャル <https://www.tsujileaks.com/?p=10>`_ 
      - 2011-02-21T01:46+09:00
 
+.. _第327回 あなたの心に永続化！スペシャル！: https://www.tsujileaks.com/?p=2426
+.. _S3#327: https://www.tsujileaks.com/?p=2426
 .. _第326回 サンタはいつやってくる！？スペシャル！: https://www.tsujileaks.com/?p=2422
 .. _S3#326: https://www.tsujileaks.com/?p=2422
 .. _第325回 今日から冬ということにします！スペシャル！: https://www.tsujileaks.com/?p=2419
