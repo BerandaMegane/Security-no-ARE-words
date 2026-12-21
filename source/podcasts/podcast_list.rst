@@ -33,6 +33,9 @@
    * - ID
      - タイトル
      - 公開日
+   * - S3#329
+     - `第329回 アレの振り返りお待ちしておりまスペシャル！ <https://www.tsujileaks.com/?p=2435>`_ 
+     - 2026-12-21T20:00+09:00
    * - S3#328
      - `第328回 あなたの清き一票を！スペシャル！ <https://www.tsujileaks.com/?p=2430>`_ 
      - 2026-12-15T08:00+09:00
@@ -1240,6 +1243,8 @@
      - `第1回 タイトルも決まってないけどとりあえず始めましたスペシャル <https://www.tsujileaks.com/?p=10>`_ 
      - 2011-02-21T01:46+09:00
 
+.. _第329回 アレの振り返りお待ちしておりまスペシャル！: https://www.tsujileaks.com/?p=2435
+.. _S3#329: https://www.tsujileaks.com/?p=2435
 .. _第328回 あなたの清き一票を！スペシャル！: https://www.tsujileaks.com/?p=2430
 .. _S3#328: https://www.tsujileaks.com/?p=2430
 .. _第327回 あなたの心に永続化！スペシャル！: https://www.tsujileaks.com/?p=2426
