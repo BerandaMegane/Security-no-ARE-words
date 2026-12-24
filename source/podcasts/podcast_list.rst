@@ -33,6 +33,54 @@
    * - ID
      - タイトル
      - 公開日
+   * - S3#329
+     - `第329回 アレの振り返りお待ちしておりまスペシャル！ <https://www.tsujileaks.com/?p=2435>`_ 
+     - 2026-12-21T20:00+09:00
+   * - S3#328
+     - `第328回 あなたの清き一票を！スペシャル！ <https://www.tsujileaks.com/?p=2430>`_ 
+     - 2026-12-15T08:00+09:00
+   * - S3#327
+     - `第327回 あなたの心に永続化！スペシャル！ <https://www.tsujileaks.com/?p=2426>`_ 
+     - 2026-12-07T20:00+09:00
+   * - S3#326
+     - `第326回 サンタはいつやってくる！？スペシャル！ <https://www.tsujileaks.com/?p=2422>`_ 
+     - 2026-12-01T20:00+09:00
+   * - S3#325
+     - `第325回 今日から冬ということにします！スペシャル！ <https://www.tsujileaks.com/?p=2419>`_ 
+     - 2026-11-24T08:00+09:00
+   * - S3#324
+     - `第324回 為になるオススメ！スペシャル！ <https://www.tsujileaks.com/?p=2412>`_ 
+     - 1900-01-01T00:00+09:00
+   * - S3#323
+     - `第323回 やんす！やんす！！スペシャル！ <https://www.tsujileaks.com/?p=2408>`_ 
+     - 2026-11-03T12:00+09:00
+   * - S3#322
+     - `第322回 ゴジラ型ってあったよね！スペシャル！ <https://www.tsujileaks.com/?p=2400>`_ 
+     - 2026-10-26T20:00+09:00
+   * - S3#321
+     - `第321回 煙に突っ込まないで行くぜ！スペシャル！ <https://www.tsujileaks.com/?p=2394>`_ 
+     - 2026-10-20T20:00+09:00
+   * - S3#320
+     - `第320回 賑やかし少なめ！スペシャル！ <https://www.tsujileaks.com/?p=2387>`_ 
+     - 2026-10-12T20:00+09:00
+   * - S3#319
+     - `第319回 止まない雨はないじゃない！明けない夜もないじゃない！スペシャル！ <https://www.tsujileaks.com/?p=2382>`_ 
+     - 2026-09-28T20:00+09:00
+   * - S3#318
+     - `第318回 サイバーやねん！スペシャル！ <https://www.tsujileaks.com/?p=2377>`_ 
+     - 1900-01-01T00:00+09:00
+   * - S3#317
+     - `第317回 あがるよねぇ～！スペシャル！ <https://www.tsujileaks.com/?p=2373>`_ 
+     - 2026-09-14T20:00+09:00
+   * - S3#316
+     - `第316回 励まして！褒めて！スペシャル！ <https://www.tsujileaks.com/?p=2368>`_ 
+     - 2026-09-07T20:00+09:00
+   * - S3#315
+     - `第315回 みんなのトラブルシュートを教えて！スペシャル！ <https://www.tsujileaks.com/?p=2364>`_ 
+     - 2026-08-24T20:00+09:00
+   * - S3#314
+     - `第314回 セキュリティのアレ f！スペシャル！ <https://www.tsujileaks.com/?p=2358>`_ 
+     - 2026-08-17T20:00+09:00
    * - S3#313
      - `第313回 「ランダム」って入力できへんねん！スペシャル！ <https://www.tsujileaks.com/?p=2351>`_ 
      - 2026-08-10T20:00+09:00
@@ -1195,6 +1243,38 @@
      - `第1回 タイトルも決まってないけどとりあえず始めましたスペシャル <https://www.tsujileaks.com/?p=10>`_ 
      - 2011-02-21T01:46+09:00
 
+.. _第329回 アレの振り返りお待ちしておりまスペシャル！: https://www.tsujileaks.com/?p=2435
+.. _S3#329: https://www.tsujileaks.com/?p=2435
+.. _第328回 あなたの清き一票を！スペシャル！: https://www.tsujileaks.com/?p=2430
+.. _S3#328: https://www.tsujileaks.com/?p=2430
+.. _第327回 あなたの心に永続化！スペシャル！: https://www.tsujileaks.com/?p=2426
+.. _S3#327: https://www.tsujileaks.com/?p=2426
+.. _第326回 サンタはいつやってくる！？スペシャル！: https://www.tsujileaks.com/?p=2422
+.. _S3#326: https://www.tsujileaks.com/?p=2422
+.. _第325回 今日から冬ということにします！スペシャル！: https://www.tsujileaks.com/?p=2419
+.. _S3#325: https://www.tsujileaks.com/?p=2419
+.. _第324回 為になるオススメ！スペシャル！: https://www.tsujileaks.com/?p=2412
+.. _S3#324: https://www.tsujileaks.com/?p=2412
+.. _第323回 やんす！やんす！！スペシャル！: https://www.tsujileaks.com/?p=2408
+.. _S3#323: https://www.tsujileaks.com/?p=2408
+.. _第322回 ゴジラ型ってあったよね！スペシャル！: https://www.tsujileaks.com/?p=2400
+.. _S3#322: https://www.tsujileaks.com/?p=2400
+.. _第321回 煙に突っ込まないで行くぜ！スペシャル！: https://www.tsujileaks.com/?p=2394
+.. _S3#321: https://www.tsujileaks.com/?p=2394
+.. _第320回 賑やかし少なめ！スペシャル！: https://www.tsujileaks.com/?p=2387
+.. _S3#320: https://www.tsujileaks.com/?p=2387
+.. _第319回 止まない雨はないじゃない！明けない夜もないじゃない！スペシャル！: https://www.tsujileaks.com/?p=2382
+.. _S3#319: https://www.tsujileaks.com/?p=2382
+.. _第318回 サイバーやねん！スペシャル！: https://www.tsujileaks.com/?p=2377
+.. _S3#318: https://www.tsujileaks.com/?p=2377
+.. _第317回 あがるよねぇ～！スペシャル！: https://www.tsujileaks.com/?p=2373
+.. _S3#317: https://www.tsujileaks.com/?p=2373
+.. _第316回 励まして！褒めて！スペシャル！: https://www.tsujileaks.com/?p=2368
+.. _S3#316: https://www.tsujileaks.com/?p=2368
+.. _第315回 みんなのトラブルシュートを教えて！スペシャル！: https://www.tsujileaks.com/?p=2364
+.. _S3#315: https://www.tsujileaks.com/?p=2364
+.. _第314回 セキュリティのアレ f！スペシャル！: https://www.tsujileaks.com/?p=2358
+.. _S3#314: https://www.tsujileaks.com/?p=2358
 .. _第313回 「ランダム」って入力できへんねん！スペシャル！: https://www.tsujileaks.com/?p=2351
 .. _S3#313: https://www.tsujileaks.com/?p=2351
 .. _第312回 28巻247話！スペシャル！: https://www.tsujileaks.com/?p=2343
